@@ -5,7 +5,7 @@ Merit | Edge Resume Parser and Scorer
 
 ### Dependencies
 * Must have Latex installed!
-* pdfquery (`pip install pdfquey`)
+* pdfquery (`pip install pdfquery`)
 * pdfminer (`pip install pdfminer`)
 
 Our resume parser and scorer use these components to create a Latex .pdf file of results:
